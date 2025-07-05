@@ -1,4 +1,6 @@
-# SAFT
+# SAFT: Structure-aware Transformers for Textual Interaction Classification
+
+SIGIR 2025 paper, available at [arXiv](https://arxiv.org/abs/2504.04861)
 
 This repository contains the source code and datasets for running the experiments.
 
